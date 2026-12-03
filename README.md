@@ -81,13 +81,9 @@ Claude Code:
 git clone https://github.com/ekandreas/skrivstil ~/.claude/skills/skrivstil
 ```
 
-OpenAI Codex:
+Andra verktyg som kan läsa Agent Skills, till exempel OpenAI Codex: se i verktygets dokumentation var skills ska ligga, och kopiera mappen dit.
 
-```bash
-git clone https://github.com/ekandreas/skrivstil ~/.codex/skills/skrivstil
-```
-
-Andra verktyg som kan läsa Agent Skills: se i verktygets dokumentation var skills ska ligga, och kopiera mappen dit. Starta en ny session efteråt.
+Starta en ny session efteråt.
 
 ### Om ditt verktyg inte kan läsa skills
 
