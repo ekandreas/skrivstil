@@ -31,7 +31,10 @@ Villkor, tidsfrister och rättsliga förbehåll behålls ordagrant i sak.
 
 ## lättläst
 
-ISO/IEC 23859:2023 och Inclusion Europes regler "Information for all".
+Inclusion Europes regler "Information for all" och ISO/IEC 23859:2023.
+ISO-standarden gäller skriven text i användargränssnitt och ger ingen
+språkspecifik vägledning. Reglerna nedan kommer främst från Inclusion Europe
+och används här på all slags text.
 Källa: https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/
 
 - En idé per mening. Sikta på högst 15 ord.
@@ -61,8 +64,12 @@ Säg det om användaren tänker publicera texten under den beteckningen.
 Europarådets referensram, nivå A2–B1.
 Källa: https://www.coe.int/en/web/common-european-framework-reference-languages
 
+CEFR beskriver vad en person kan förstå på varje nivå, inte hur en text ska
+skrivas. Talen nedan är skillens egna riktvärden för att en läsare på A2–B1
+ska kunna följa texten.
+
 - Högfrekvent vardagsordförråd. Byt ovanliga ord mot vanliga.
-- Meningar på 8–15 ord.
+- Meningar på cirka 8–15 ord.
 - Enkla tempus: presens, preteritum, perfekt och enkel framtid. Undvik
   konjunktiv och sammansatta tidsformer.
 - Enkla bindeord: och, men, eftersom, när, om, så, sedan.
@@ -188,9 +195,13 @@ Texten ska läsas som vanlig engelska men gå att tolka entydigt som logik.
 - Pronomen och bestämda substantiv syftar på närmast föregående passande
   substantiv. Är syftningen det minsta oklar, upprepa substantivet.
 - Samma ord för samma sak, alltid. Synonymer räknas som olika saker.
-- Inga modala garderingar, idiom, metaforer eller underförstådda led.
-- Krav skrivs som fakta eller regler ("Every user has a password."), inte
-  "should".
+- Inga idiom, metaforer eller underförstådda led.
+- **Modalitet behålls.** ACE har `can`, `must`, `should` och `may` (och
+  `it is possible that`, `it is necessary that`). En rekommendation
+  ("Every user should have a password.") får inte bli ett faktum ("Every user
+  has a password."), och ett krav får inte bli en rekommendation.
+- Vaga garderingar som saknar motsvarighet i ACE ("probably", "sort of",
+  "as far as we know") lyfts ut och nämns efter texten.
 
 Sådant som inte går att uttrycka som fakta eller regler (åsikter, motiveringar,
 tonläge) lyfts ut och nämns efter texten. Texten är skriven enligt ACE:s
@@ -200,8 +211,8 @@ konstruktionsregler men inte körd genom ACE-parsern.
 
 Bara engelska. Källa: https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000
 
-- Använd bara ord från de cirka 3000 vanligaste engelska orden (ungefär nivå
-  A1–B2). Är du osäker på om ett ord ingår, välj ett vanligare.
+- Använd bara ord från Oxford 3000: de cirka 3000 ord Oxford bedömer som
+  viktigast att lära sig, valda efter både frekvens och nytta (nivå A1–B2). Är du osäker på om ett ord ingår, välj ett vanligare.
 - Ord utanför listan som måste vara kvar (namn, facktermer) förklaras med
   ord från listan första gången.
 - Meningsbyggnaden får vara normal; det är ordförrådet som begränsas.

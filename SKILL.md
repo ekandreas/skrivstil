@@ -56,14 +56,14 @@ författa ny text från noll.
 | Läge | Kärna | Språk |
 |---|---|---|
 | `klarspråk` | ISO 24495-1: läsaren ska hitta, förstå och kunna använda informationen | Alla |
-| `lättläst` | ISO/IEC 23859 och Inclusion Europe: en idé per mening, en mening per rad | Alla |
-| `cefr` | Nivå A2–B1: högfrekventa ord, 8–15 ord per mening, inga idiom | Alla |
+| `lättläst` | Inclusion Europe och ISO/IEC 23859: en idé per mening, en mening per rad | Alla |
+| `cefr` | Läsbart på nivå A2–B1: högfrekventa ord, korta meningar, inga idiom | Alla |
 | `cdc` | CDC Clear Communication Index: huvudbudskap först, tydlig uppmaning, siffror förklarade | Alla |
 | `ux` | Gränssnittstext: kort, nyckelordet först, "du", säg vad som händer sedan | Alla |
 | `amazon` | Narrativt PM: slutsatsen först, hela stycken, data i stället för adjektiv | Alla |
 | `ste100` | ASD-STE100: instruktioner högst 20 ord, beskrivningar högst 25, imperativ och aktiv form | Engelska |
 | `ace` | Attempto Controlled English: varje mening ett faktum eller en regel, entydig | Engelska |
-| `oxford3000` | Bara de cirka 3000 vanligaste engelska orden | Engelska |
+| `oxford3000` | Bara ord från Oxford 3000, de cirka 3000 viktigaste orden att lära sig | Engelska |
 | `basic-english` | Ogdens Basic English, 850 ord | Engelska |
 | `globish` | Globish och VOA Learning English, cirka 1500 ord | Engelska |
 | `awl` | Akademiskt ordförråd från Academic Word List | Engelska |
@@ -96,17 +96,26 @@ verifieras. Skriv aldrig att en text "uppfyller", "är certifierad enligt" eller
 
 ## Mätning
 
-Uppskatta inte längd och meningslängd. Mät:
+Uppskatta inte längd och meningslängd. Mät med `scripts/textstat.py`, som
+ligger i samma mapp som den här filen. Ange sökvägen dit skillen är
+installerad:
 
 ```bash
-python3 ~/.claude/skills/skrivstil/scripts/textstat.py original.txt omskriven.txt --max 20
+python3 scripts/textstat.py original.txt omskriven.txt --max 20
 ```
 
 Skriptet visar ord, meningar, medel- och maxlängd per mening för varje fil,
 ändringen i procent mellan första och sista filen, och med `--max N` de
 meningar som är längre än N ord. Ta bara med `--max` när läget har en gräns
 för meningslängd. Med `--lines` listas rader som innehåller mer
-än en mening (för `lättläst`). Lägg texterna i sessionens scratchpad-katalog.
+än en mening (för `lättläst`). Lägg texterna i en tillfällig katalog, inte i
+användarens projekt.
+
+Meningsdelningen är en heuristik som kan ta fel vid förkortningar. Läs de
+flaggade meningarna och raderna, och lita inte bara på antalet. Skriptet räknar
+inte kodblock, inline-kod och länkadresser. Går skriptet inte att köra (ingen
+Python, inget skal): räkna orden själv så noga det går och skriv i leveransen
+att siffran är uppskattad.
 
 | Läge | Mål |
 |---|---|
@@ -115,7 +124,7 @@ för meningslängd. Med `--lines` listas rader som innehåller mer
 | `standard`, `flytande`, `formell` | Längden inom cirka ±10 % |
 | `kreativ` | Längden inom cirka ±20 % |
 | `enkel` | Medellängd högst cirka 15 ord per mening, `--max 20` |
-| `cefr` | Meningar på 8–15 ord, `--max 15` |
+| `cefr` | Meningar på cirka 8–15 ord, `--max 15` (skillens riktvärde, inte ett CEFR-krav) |
 | `lättläst` | En mening per rad, `--max 15 --lines` |
 | `amazon` | `--max 30` |
 | `globish` | `--max 15` |

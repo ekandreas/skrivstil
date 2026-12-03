@@ -92,8 +92,10 @@ Mål: 30–50 % färre ord, alla viktiga punkter kvar.
 
 - Stryk i den här ordningen: utfyllnad och inledningsfraser ("vi vill härmed
   informera om att", "det är viktigt att notera att"), upprepningar,
-  garderingar som inte bär innehåll, exempel utöver det första, bakgrund som
-  läsaren redan kan.
+  garderingar som inte bär innehåll, exempel som bara illustrerar samma sak en
+  gång till, bakgrund som inte behövs för att förstå resten.
+- Ett exempel eller en bakgrundsmening som bär ett eget faktum, en egen siffra
+  eller ett eget villkor är en poäng och ska vara kvar.
 - Slå ihop meningar som säger nästan samma sak.
 - Byt omskrivningar mot ett ord ("på grund av det faktum att" blir "eftersom").
 - Varje självständig poäng, siffra, villkor och åtgärd ska finnas kvar.
